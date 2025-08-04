@@ -205,7 +205,7 @@ format = '\[[$time]($style)\]'
 disabled = false
 
 [username]
-format = '\[$user]($style)\'
+format = '[$user]($style)'
 
 [vagrant]
 format = '\[[$symbol($version)]($style)\]'

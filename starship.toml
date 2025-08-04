@@ -106,6 +106,10 @@ format = '\[[$symbol($version)]($style)\]'
 [hg_branch]
 format = '\[[$symbol$branch]($style)\]'
 
+[hostname]
+ssh_only = true
+format = '[$ssh_symbol$hostname]($style)'
+
 [java]
 format = '\[[$symbol($version)]($style)\]'
 
@@ -201,7 +205,7 @@ format = '\[[$time]($style)\]'
 disabled = false
 
 [username]
-format = '\[[$user]($style)\]'
+format = '\[$user]($style)\'
 
 [vagrant]
 format = '\[[$symbol($version)]($style)\]'

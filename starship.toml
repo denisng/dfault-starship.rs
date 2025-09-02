@@ -216,6 +216,9 @@ format = '\[[$symbol($version)]($style)\]'
 [zig]
 format = '\[[$symbol($version)]($style)\]'
 
+[shell]
+disabled = false
+
 [solidity]
 format = '\[[$symbol($version)]($style)\]'
 
